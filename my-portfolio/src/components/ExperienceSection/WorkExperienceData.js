@@ -1,13 +1,15 @@
 const workExperienceData = [
   {
-    company: "Direct Client (Independent)",
+    company: "Balt Productions Inc.",
     positions: [
       {
-        title: "Independent Virtual Assistant (Software QA / Digital Marketing)",
-        dates: "Sep 2026 - Nov 2026",
+        title: "Independent Virtual Assistant - Software QA and Social Media (Short-Term Contract)",
+        dates: "Aug 2026 - Nov 2026",
         descrption: [
-          "Invited by the client to continue providing software QA and digital marketing support independently after they concluded their contract with Doneverse.",
-          "Tested software applications, documented bugs and usability issues in Linear, and supported website, funnel, social media, and campaign initiatives.",
+          "Tested functionality and usability across TestFlight builds and App Store releases of two iOS apps, Recipe Roulette and Greatflix.",
+          "Evaluated AI-generated responses in both apps and recommended improvements for the client's review.",
+          "Used Cursor with the Linear MCP integration to log bugs and usability issues in Linear, including steps to reproduce, screenshots, and screen recordings.",
+          "Designed social media posts in Figma and published them on Instagram.",
         ],
       },
     ],
